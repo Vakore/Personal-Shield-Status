@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "shieldvisuals",
+	"version": "${version}",
+	"name": "Shield Visuals",
+	"description": "Client-side first-person shield tweaks: hides a disabled shield and shows the block-delay / server-confirmation stages while raising it.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/shieldvisuals/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.shieldvisuals.ShieldVisuals"],
+		"modmenu": ["dev.shieldvisuals.ModMenuIntegration"]
+	},
+	"mixins": ["shieldvisuals.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "dev.shieldvisuals.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"FirstPersonHandsAndItemsMixin",
+		"FirstPersonHandsAndItemsRendererMixin",
+		"LivingEntityAccessor",
+		"LocalPlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
